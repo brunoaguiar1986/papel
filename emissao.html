@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papel de Encaminhamento</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/emissao.css">
+</head>
+<body>
+  <div id="previa-papel">
+
+    <div class="cabecalho-senai">
+      <img src="assets/logos_senai_preto_0.png" class="logo-senai" alt="">
+      <div class="escola-senai">Escola SENAI "Nami Jafet"</div>
+    </div>
+    
+    <div class="titulo-formulario">Encaminhamento de Aluno</div>
+
+    <div>
+      <div class="linha-campo">
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Nome:</span>
+          <span id="saida-nome" class="saida-campo"></span>
+        </div>
+        <div class="grupo-campo curto">
+          <span class="rotulo-campo">N°:</span>
+          <span id="saida-n" class="saida-campo"></span>
+        </div>
+      </div>
+
+      <div class="linha-campo">
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Turma:</span>
+          <span id="saida-turma" class="saida-campo"></span>
+        </div>
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Curso:</span>
+          <span id="saida-curso" class="saida-campo"></span>
+        </div>
+      </div>
+
+      <div class="linha-campo">
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Data:</span>
+          <span id="saida-data" class="saida-campo"></span>
+        </div>
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Horário:</span>
+          <span id="saida-horario" class="saida-campo"></span>
+        </div>
+      </div>
+
+      <div class="espaco-previa-radios">
+        <div class="rotulo-campo" style="margin-bottom: 4px;">Encaminhado ao (a):</div>
+        <div class="espaco-previa-radios-lista">
+          <div class="linha-radio"><span id="saida-coord" class="marcador-radio">( )</span> Coordenador Técnico/ Pedagógico</div>
+          <div class="linha-radio"><span id="saida-instrutor" class="marcador-radio">( )</span> Instrutor Orientador</div>
+          <div class="linha-radio"><span id="saida-docente" class="marcador-radio">( )</span> Docente</div>
+          <div class="linha-radio"><span id="saida-orientadora" class="marcador-radio">( )</span> Orientadora de Prática</div>
+          <div class="linha-radio"><span id="saida-assistente" class="marcador-radio">( )</span> Assistente Técnico</div>
+          <div class="linha-radio"><span id="saida-secretaria" class="marcador-radio">( )</span> Secretaria</div>
+          <div class="linha-radio"><span id="saida-portaria" class="marcador-radio">( )</span> Portaria</div>
+          <div class="linha-radio"><span id="saida-atraso" class="marcador-radio">( )</span> Atraso</div>
+          <div class="linha-radio">
+            <span id="saida-outro" class="marcador-radio">( )</span> 
+            <span class="rotulo-campo">Outro:</span>
+            <span id="saida-outro-texto" class="saida-campo ml-1"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="area-texto-longo espaco-previa-textos">
+        <div class="rotulo-campo">Motivo:</div>
+        <div id="saida-motivo" class="saida-campo-longo"></div>
+      </div>
+
+      <div class="area-texto-longo">
+        <div class="rotulo-campo">Observação:</div>
+        <div id="saida-obs" class="saida-campo-longo"></div>
+      </div>
+
+      <div class="linha-assinatura">
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Encaminhado por:</span>
+          <span id="saida-encaminhado" class="saida-campo"></span>
+        </div>
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Atendido por:</span>
+          <span id="saida-atendido" class="saida-campo"></span>
+        </div>
+        <div class="grupo-campo">
+          <span class="rotulo-campo">Autorizado por:</span>
+          <span id="saida-autorizado" class="saida-campo"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<button class="print" onclick="printPrevia()">Imprimir</button>
+
+  <script src="emissao.js"></script>
+</body>
+</html>

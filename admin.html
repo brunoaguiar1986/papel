@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encaminhamento Escolar | Admin</title>
+  <link rel="stylesheet" href="style/admin.css">
+  <link rel="icon" href="assets/iconSite.png">
+
+
+
+
+</head>
+<body>
+
+  <header class="header">
+    <div class="logoDiv" onclick="location.href='index.html'">
+      <img class="logoSenai" src="assets/logoSenai_Black.png" alt="">
+      <span class="logoText">Encaminhamento Escolar</span>
+    </div>
+  </header>
+
+  <div class="container">
+
+   <p class="titleSite">Atrasos</p> 
+    <div class="filtro-data">
+      <label for="filtroData">Filtrar por data:</label>
+      <input type="date" id="filtroData">
+      <button class="btn-filtros" id="btnFiltrar" onclick="filtrarAtrasos()">Filtrar</button>
+      <button class="btn-filtros" onclick="carregarAtrasos()">Mostrar todos</button>
+    </div>
+
+    <div id="listaAtrasos" class="lista-atrasos"></div>
+  </div>
+
+  <script src="admin.js"></script>
+  <script src="lock.js"></script>
+</body>
+</html>

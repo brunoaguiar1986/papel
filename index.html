@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encaminhamento - Formulário</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="icon" href="assets/iconSite.png">
+  <meta http-equiv="refresh" content="60">
+</head>
+<body>
+  <header>
+
+    <div class="logoDiv" onclick="location.href='admin-login.html'">
+
+       <img class="logoSenai" src="assets/logoSenai_Black.png"">
+
+        <span class="titleHome">Encaminhamento escolar</span>
+
+  </div>
+
+
+  </header>
+
+
+  <div class="container-principal">
+    <div class="coluna-formulario">
+      <h1 class="titulo-h1">Papel de encaminhamento</h1>
+      <p class="paragrafo-descricao">Preencha os campos abaixo para gerar seu documento</p>
+
+
+
+      <form id="formulario-senai">
+      <div class="groupGeralForm">
+        <div class="group1-form">
+
+          <div class="grid-campos grid-campos-3">
+            <div class="col-span-2">
+              <label for="entrada-nome">Nome do Aluno</label>
+              <input type="text" id="entrada-nome" required>
+            </div>
+            <div>
+              <label for="entrada-n">N°</label>
+              <input type="text" id="entrada-n">
+            </div>
+          </div>
+  
+          <div class="grid-campos grid-campos-2">
+            <div>
+              <label for="entrada-turma">Turma</label>
+              <input type="text" id="entrada-turma">
+            </div>
+            <div>
+              <label for="entrada-curso">Curso</label>
+              <input type="text" id="entrada-curso">
+            </div>
+          </div>
+  
+          <div class="grid-campos grid-campos-2">
+            <div>
+              <label for="entrada-data">Data</label>
+              <input type="text" id="entrada-data" readonly>
+            </div>
+            <div>
+              <label for="entrada-horario">Horário</label>
+              <input type="text" id="entrada-horario" readonly>
+            </div>
+          </div>
+  
+          <fieldset>
+            <legend>Encaminhado ao (a):</legend>
+            <div class="container-radios">
+              <div class="item-radio"><input id="entrada-coord" name="encaminhado" type="radio" value="coord"><label for="entrada-coord">Coordenador Técnico/ Pedagógico</label></div>
+              <div class="item-radio"><input id="entrada-instrutor" name="encaminhado" type="radio" value="instrutor"><label for="entrada-instrutor">Instrutor Orientador</label></div>
+              <div class="item-radio"><input id="entrada-docente" name="encaminhado" type="radio" value="docente"><label for="entrada-docente">Docente</label></div>
+              <div class="item-radio"><input id="entrada-orientadora" name="encaminhado" type="radio" value="orientadora"><label for="entrada-orientadora">Orientadora de Prática</label></div>
+              <div class="item-radio"><input id="entrada-assistente" name="encaminhado" type="radio" value="assistente"><label for="entrada-assistente">Assistente Técnico</label></div>
+              <div class="item-radio"><input id="entrada-secretaria" name="encaminhado" type="radio" value="secretaria"><label for="entrada-secretaria">Secretaria</label></div>
+              <div class="item-radio"><input id="entrada-portaria" name="encaminhado" type="radio" value="portaria"><label for="entrada-portaria">Portaria</label></div>
+              <!-- <div class="item-radio"><input id="entrada-atraso" name="encaminhado" type="radio" value="atraso"><label for="entrada-atraso">Atraso</label></div> -->
+              <div class="item-radio"><input id="entrada-outro" name="encaminhado" type="radio" value="outro"><label for="entrada-outro">Outro:</label><input type="text" id="entrada-outro-texto"></div>
+            </div>
+          </fieldset>
+      </div>
+    
+        <div class="group2-form">
+          <div><label for="entrada-motivo">Motivo</label><textarea id="entrada-motivo" rows="4"></textarea></div>
+          <div><label for="entrada-obs">Observação</label><textarea id="entrada-obs" rows="4"></textarea></div>
+          <div><label for="entrada-encaminhado">Autorizado e encaminhado por:</label><input type="text" id="entrada-encaminhado"></div>
+          <div><label for="entrada-atendido">Professor:</label><input type="text" id="entrada-atendido"></div>
+          <!-- <div><label for="entrada-autorizado">Autorizado por:</label><input type="text" id="entrada-autorizado"></div> -->
+        </div>
+      </div>
+
+
+      </form>
+
+      <button class="send-button" onclick="finish()">Finalizar</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
